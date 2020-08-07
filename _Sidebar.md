@@ -1,7 +1,11 @@
 **Konfiguracja wstępna**
   * [[Instalacja]]
+    * Pierwsze uruchomienie
+    * Dodatkowe kroki dla systemów starszych niż Windows 8 (opcjonalne dla nowszych systemów)
+    * Prekonfiguracja
 
 **Obsługa Logusia**
 * [[Menu główne]]
 * [[Ustawienia]]
 * [[FAQ]]
+* [[Kontakt]]
