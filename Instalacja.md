@@ -6,7 +6,7 @@
 
 Jak można wywnioskować z powtarzającego się tekstu Logus **musi znajdować się w folderze z logami MTA**, czyli (o ile nie zmienialiśmy domyślnej lokalizacji podczas instalacji MTA) **`..\MTA San Andreas 1.5\MTA\logs\`**.
 
-* Przeniosłem Logusia do folderu z logami i program dalej pokazuje powyższe wiadomości, co robić?
+* **Przeniosłem Logusia do folderu z logami i program dalej pokazuje powyższe wiadomości, co robić?**
   * Upewnij się, że w folderze znajduje się plik console.log,
     * Jeżeli znalazłeś owy plik, a program nadal nie przechodzi dalej, skorzystaj z [[Kontakt]].
     * Jeżeli nie znalazłeś pliku, uruchom MTA i spróbuj ponownie. Jeżeli to nie przynosi skutku, skorzystaj z [[Kontakt]].
@@ -19,7 +19,7 @@ do poprawnego działania Logusia wymagany jest zewnętrzny program, emulator kon
 ### Pobrałem Cmder, co teraz?
 
   * Nic trudnego, wypakuj go w wybranym przez siebie folderze, uruchom `Cmder.exe` i postępuj zgodnie z poniższym gifem:
-  * 
+   
   ![Cmder](images/settings_Cmder.gif)
 
   * Dostosuj ustawienia do swoich potrzeb (gotowe ustawienia - [KLIK](images/forleniuchy.xml), wybierz plik używając przycisku `Import` w ustawieniach, a następnie kliknij `Save settings`)
