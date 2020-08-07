@@ -1,6 +1,7 @@
-* Konfiguracja wstępna
+**Konfiguracja wstępna**
   * [[Instalacja]]
-  * [[Instalacja w systemie Windows 7]]
+
+**Obsługa Logusia**
 * [[Menu główne]]
 * [[Ustawienia]]
 * [[FAQ]]
