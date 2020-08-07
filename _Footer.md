@@ -1,1 +1,1 @@
-**Logus - konsolowy program do przeglądania logów, czat z serwera w konsoli oraz powiadomienia dźwiękowe pod PTS MTA:SA. Tworzony pod systemy Windows.**
+### Logus - konsolowy program do przeglądania logów, czat z serwera w konsoli oraz powiadomienia dźwiękowe pod PTS MTA:SA. Tworzony pod systemy Windows.
