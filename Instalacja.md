@@ -4,7 +4,7 @@
 
 ![filenotfound](images/filenotfound.gif)
 
-Jak można wywnioskować z powtarzającego się tekstu Logus **musi znajdować się w folderze z logami MTA**, czyli (o ile nie zmienialiśmy domyślnej lokalizacji podczas instalacji MTA) **`..\MTA San Andreas 1.5\MTA\logs\`**.
+Jak można wywnioskować z powtarzającego się tekstu Logus **musi znajdować się w folderze z logami MTA**, czyli (o ile nie zmienialiśmy domyślnej lokalizacji podczas instalacji MTA) **`C:\Program Files (x86)\MTA San Andreas 1.5\MTA\logs\`**.
 
 * **Przeniosłem Logusia do folderu z logami i program dalej pokazuje powyższe wiadomości, co robić?**
   * Upewnij się, że w folderze znajduje się plik console.log,

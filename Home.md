@@ -10,6 +10,7 @@
 
 **Obsługa Logusia**
 * [[Menu główne]]
+* [[LiveChat]]
 * [[Ustawienia]]
 * [[FAQ]]
 * [[Kontakt]]
