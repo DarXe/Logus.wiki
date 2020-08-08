@@ -1,6 +1,6 @@
 # Pierwsze uruchomienie
 
-**Jeśli uruchomimy program bez wcześnieszego przeniesienia go do folderu z logami MTA, otrzymamy następującą wiadomość:**
+**Jeśli uruchomimy program bez wcześniejszego przeniesienia go do folderu z logami MTA, otrzymamy następującą wiadomość:**
 
 ![filenotfound](images/filenotfound.gif)
 
