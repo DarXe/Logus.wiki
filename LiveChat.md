@@ -9,7 +9,7 @@ LiveChat po uruchomieniu przywita nas następującym widokiem:
 
 ### Dodatkowe funkcje LiveChat
 
-Spora część funkcjonalności LiveChat dzieje się z poziomu konsoli MTA i właśnie takimi się zajmiemy.
+Spora część funkcjonalności LiveChat dzieje się z poziomu konsoli MTA i to właśnie opisem takich się zajmiemy.
 
 
 
