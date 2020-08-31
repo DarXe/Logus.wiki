@@ -22,7 +22,7 @@ do poprawnego działania Logusia wymagany jest zewnętrzny program, emulator kon
    
   ![Cmder](images/settings_Cmder.gif)
 
-  * Dostosuj ustawienia do swoich potrzeb (gotowe ustawienia - [KLIK](images/forleniuchy.xml), wybierz plik używając przycisku `Import` w ustawieniach, a następnie kliknij `Save settings`)
+  * Dostosuj ustawienia do swoich potrzeb, wybierz plik używając przycisku `Import` w ustawieniach, a następnie kliknij `Save settings`)
   * Jeśli wszystko poszło pomyślnie, polskie znaki itp. powinny wyświetlać się poprawnie.
 
 # Prekonfiguracja
