@@ -6,8 +6,6 @@ Po kliknięciu odpowiedniego przycisku w menu głównym zostajemy przeniesieni d
 
 * **[<kbd>r</kbd>] Przywróć ustawienia domyślne**
   * **opis:** przywraca ustawienia do wartości domyślnych
-* **[<kbd>a</kbd>] Język na PTS: PL**
-  * **opis:** zależnie od wyboru będzie tam PL lub ENG. Wymagana do poprawnego wykrywania wiadomości z serwera
 * **[<kbd>p</kbd>] Dźwięk wiadomości PW: TAK**
   * **opis:** włączenie lub wyłączenie powiadomień
 * **[<kbd>t</kbd>] Dźwięk wiadomości teamowych: TAK**
@@ -28,11 +26,15 @@ Po kliknięciu odpowiedniego przycisku w menu głównym zostajemy przeniesieni d
   * **opis:** częstotliwość, czyli brzmienie dźwięku
 * **[<kbd>5</kbd>] Przerwa między dźwiękami(50-1000): 50**
   * **opis:** przerwa między pojedynczymi "pipnięciami"
-* **[<kbd>m</kbd>] Automatyczne przenoszenie logów: TAK, przy `x` wierszach**
+* **[<kbd>u</kbd>] Minimalny dynamiczny refresh w LiveChat: 250**
+  * **opis:** tak, to oznacza dokładnie to co ma oznaczać - refresh nie zejdzie poniżej tej wartości
+* **[<kbd>o</kbd>] Maksymalny dynamiczny refresh w LiveChat: 1250**
+  * **opis:** tak, to oznacza dokładnie to co ma oznaczać - refresh nie wejdzie powyżej tej wartości
+* **[<kbd>m</kbd>] Automatyczne przenoszenie logów: NIE**
   * **opis:** ilość wierszy w pliku console.log do przeniesienia zawartości do pliku logus.log
 * **[<kbd>6</kbd>] Czas rozładowywania towaru: 1:30**
   * **opis:** czas rozładowywania towaru, używana w timerze
-* **[<kbd>7</kbd>] Sam wybiiorę / Skrypt: 6min - Sam wybiorę**
+* **[<kbd>7</kbd>] Sam wybiorę / Losowy: 6min - Sam wybiorę**
   * **opis:** jak wyżej, używana w timerze
 * **[<kbd>8</kbd>] F4 / zarobione pieniądze od ostatniego wyzerowania: $0**
   * **opis:** suma pieniędzy z przewiezionych kursów (liczona automatycznie)
