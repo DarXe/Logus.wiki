@@ -25,7 +25,7 @@ Jeśli posiadamy system Windows 10, a wygląd cmd.exe nieszczególnie trafia w t
    
   ![Cmder](images/settings_Cmder.gif)
 
-  * Dostosuj ustawienia do swoich potrzeb (gotowe ustawienia - [KLIK](images/forleniuchy.xml), wybierz plik używając przycisku `Import` w ustawieniach, a następnie kliknij `Save settings`)
+  * Dostosuj ustawienia do swoich potrzeb, wybierz plik używając przycisku `Import` w ustawieniach, a następnie kliknij `Save settings`)
   * Jeśli wszystko poszło pomyślnie, polskie znaki itp. powinny wyświetlać się poprawnie.
 
 ### Pobrałem Windows Terminal, co teraz?
