@@ -2,7 +2,7 @@
 
 Uruchamiając Logusia (zakładając, że przeszliśmy już przez proces konfiguracji lub/i mamy wygenerowany plik konfiguracyjny) naszym oczom ukaże się menu główne:
 
-![mainMenu](images/mainmenu.png)
+![mainmenu](images/menu.png)
 
 ### Zaczynając od opcji pod klawiszem <kbd>Enter</kbd> szczegółowo opiszę wszystkie opcje.
 
