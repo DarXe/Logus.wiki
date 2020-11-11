@@ -7,7 +7,8 @@
 **Obsługa Logusia**
 * [[Menu główne]]
 * [[LiveChat]]
-  * Dodatkowe funkcje LiveChat
+  * Przypisania klawiszy w LiveChat i ich rola
+  * Komendy LiveChat
 * [[Powiadomienia]]
 * [[Ustawienia]]
 * [[FAQ]]
