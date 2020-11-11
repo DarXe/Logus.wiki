@@ -85,7 +85,7 @@ Spora część funkcjonalności LiveChat dzieje się z poziomu konsoli MTA i to 
 	* Otwiera plik z ustawieniami Logusia. Po edycji zapisujemy plik i klikamy "r" w LiveChat. Jak wyżej, uważamy na wyskakujące okno z edytorem.
 * **Komenda "open console.log" oraz "open logus.log"**
 	* Otwiera plik z logami w domyślnym edytorze tekstu. Jak wyżej, uważamy na wyskakujące okno z edytorem.
-* **Komenda "set minr [ilość]" oraz "set maxr [ilość]""**
+* **Komenda "set minr [ilość]" oraz "set maxr [ilość]"**
 	* Pierwsza komenda ustawia minimalną dynamiczną wartość odświeżania, a druga maksymalną. Ze swojej strony radzę nie przekraczać minimalnego odświeżania 100, a maksymalnego 1000.
 * **Komenda "set refr [ilość]"**
 	* Ustawia refresh LiveChat - jeśli mamy włączony dynamiczne odświeżanie, komenda może być bezużyteczna.
