@@ -8,6 +8,7 @@
 * [[Menu główne]]
 * [[LiveChat]]
   * Dodatkowe funkcje LiveChat
+* [[Powiadomienia]]
 * [[Ustawienia]]
 * [[FAQ]]
 * [[Kontakt]]

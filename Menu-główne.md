@@ -44,8 +44,8 @@ Uruchamiając Logusia (zakładając, że przeszliśmy już przez proces konfigur
   * **opis:** wydruk wiadomości teamowych z plików *.log
 * **[<kbd>4</kbd>] Szukaj PW oraz odpowiedzi we wszystkich plikach .log**
   **opis:** wydruk PW oraz wiadomości z plików *.log
-* **[<kbd>p</kbd>] Szukaj przelewów od i do do graczy we wszystkich plikach**
-  * **opis:** wydruk przelewów od i do graczy we wszystkich plikach
+* **[<kbd>p</kbd>] Szukaj ostatnich 20 przelewów we wszystkich plikach .log**
+  * **opis:** ostatnie x przelewów, z 20 przelewami na stronę
 * **[<kbd>o</kbd>] Szukaj w plikach .log po dacie od-do**
   * **opis:** po podaniu poprawnej daty (spokojnie, jak podasz źle to nic nie wyszuka) pokazuje wydruk logów począwszy od daty końocowej do początkowej
 * **[<kbd>w</kbd>] Test ping - szybkie sprawdzenie, czy jest internet**
@@ -56,8 +56,6 @@ Uruchamiając Logusia (zakładając, że przeszliśmy już przez proces konfigur
   * **opis:** zmiana języka. Mimo to należy pamiętać, że jest to język Logusia, a nie język na PTS (który zmienia się w ustawieniach, patrz [[Ustawienia]])
 * **[<kbd>9</kbd>] Zmiana dźwięku na losowy**
   * **opis:** tak, robi dokładnie to co w nazwie ;P
-* **[<kbd>0</kbd>] Kodowanie (legacy): UTF-8/852**
-  * **opis:** zmiana kodowania, przydaje się (chyba) tylko w systemie starszym niż Windows 8, wyżej nie używać, nigdy
 * **[<kbd>u</kbd>] TEST UTF8 - EMOJI**
   * **opis:** jeśli mamy cywilizowany emulator konsoli wyświetli nam emotikonki i inne dzikie znaczki
 * **[<kbd>i</kbd>] INFO**

@@ -1,6 +1,6 @@
 # Witaj w Wiki Logusia!
 
-#### Wybierz interesującą cię stronę.
+Wybierz interesującą cię stronę.
 
 **Konfiguracja wstępna**
   * [[Instalacja]]
@@ -12,6 +12,7 @@
 * [[Menu główne]]
 * [[LiveChat]]
   * Dodatkowe funkcje LiveChat
+* [[Powiadomienia]]
 * [[Ustawienia]]
 * [[FAQ]]
 * [[Kontakt]]
