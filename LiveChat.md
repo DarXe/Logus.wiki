@@ -7,7 +7,7 @@
 **HUD oznaczony kolorem czerwonym jest na tyle prosty, że nie wymaga dodatkowego wyjaśniania.**
 > Wygląd LiveChat może się różnić zależnie od posiadanych ustawień oraz wersji.
 
-> Jeśli nie słyszmy powiadomień, a nie są one wyciszone (z poziomu Logusia) upewnij się, że dźwięki systemowe są wystarczająco głośne.
+> Jeśli nie słyszymy powiadomień, a nie są one wyciszone (z poziomu Logusia) upewnij się, że dźwięki systemowe są wystarczająco głośne.
 
 ### Przypisania klawiszy w LiveChat i ich rola
 
@@ -51,7 +51,7 @@ Spora część funkcjonalności LiveChat dzieje się z poziomu konsoli MTA i to 
 			* Sprawdzić w ustawieniach lub przyjrzeć się wskaźnikowi (obracająca się kreska), jeśli kolor różni się od reszty HUD'u, mamy włączone dynamiczne odświeżanie.
 * **Komenda "autorr"**
 	* Uruchamia połączonatora3000 (który próbuje się połączyć z PTS aż do skutku).
-		* Połączanatora300 można wyłączyć klikając Esc w Logusiu (lub łącząc sięz serwerem).
+		* Połączanatora300 można wyłączyć klikając Esc w Logusiu (lub łącząc się z serwerem).
 * **Komenda "rr"**
 	* Odpowiednik komendy /reconnect w grze.
 * **Komenda "quit"**
@@ -59,14 +59,14 @@ Spora część funkcjonalności LiveChat dzieje się z poziomu konsoli MTA i to 
 * **Komenda "tt"**
 	* Uruchamia timer z czasem metoda załadunku (losowy lub sam wybiorę) * czas ładowania 110%.
 * **Komenda "t'"**
-	* Uruchamia timer z czasem metoda załadunku (losowy lub sam wybiorę) * czas ładowania 100%/
+	* Uruchamia timer z czasem metoda załadunku (losowy lub sam wybiorę) * czas ładowania 100%.
 * **Komenda "nick [nowy nick]"**
 	* Jeśli nie mamy pewności, że Logus załapie zmiany nicku w sposób klasyczny, tj. komendą /nick normalnie na czacie, możemy uzyć tej (w konsoli!), aby ze spokojem zaktualizować swój nick w grze jak i w Logusiu.
 * **Komenda "set tr xx"**
 	* Trasa - przydatne jeśli wozimy w relacji AP-LS.
 		* W parametrach xx do wyboru A1, A2, L1 oraz L2.
 * **Komenda "set t [00:00]"**
-	* Uruchamia timer z podanym czasem. PS.: 0:00 też działa
+	* Uruchamia timer z podanym czasem. PS.: 0:00 też działa.
 * **Komenda "nickdb add [nick]"**
 	* Dodaje nick do bazy graczy (baza wykorzystywana jest w systemie powiadomień, jeśli nick gracza zostanie znaleziony podczas dołączania, wychodzenia, wbijania statusu zw, jj lub śmierci).
 * **Komenda "nickdb del [nick]"**
