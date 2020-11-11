@@ -16,6 +16,11 @@ Po kliknięciu odpowiedniego przycisku w menu głównym zostajemy przeniesieni d
   * **opis:** włączenie lub wyłączenie powiadomień
 * **[<kbd>c</kbd>] Dźwięk każdej wiadomości na czacie: NIE**
   * **opis:** włączenie lub wyłączenie powiadomień
+* **[<kbd>a</kbd>] Kanał aktualizacji: disable**
+  * **opis:** release: kanał aktualizacji ze stabilnymi, ale rzadkimi aktualizacjami
+  * experimental: mimo nazwy, zalecana opcja, częste aktualizacje z małą ilością błędów
+  * disable: brak aktualizacji
+  * **opis:** włączenie lub wyłączenie powiadomień
 * **[<kbd>1</kbd>] Liczba wyświetlanych wierszy: 20**
   * **opis:** liczba wierszy czatu wyświetlanych w LiveChat
 * **[<kbd>2</kbd>] Częstotliwość odświeżania(0-1000): 450**
